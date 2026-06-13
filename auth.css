@@ -1,0 +1,5 @@
+/* Auth-specific form tweaks */
+.auth-actions{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.small-link{font-size:0.9rem;color:#2e7d32;text-decoration:none}
+.small-link:hover{text-decoration:underline}
+.center-note{text-align:center;margin-top:12px;color:#666;font-size:0.95rem}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Issue - EcoReport</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="css/report.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <h2>EcoReport</h2>
+    </div>
+
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="report.html">Report Issue</a>
+    </div>
+</nav>
+
+<div class="report-container">
+
+    <h2>Report Environmental Issue</h2>
+
+    <form id="reportForm">
+
+        <label for="issueTitle">Issue Title</label>
+        <input id="issueTitle" name="title" type="text" placeholder="Enter issue title" required>
+
+        <label for="pollutionType">Pollution Type</label>
+        <select id="pollutionType" name="type" required>
+            <option value="">Select Type</option>
+            <option>Air Pollution</option>
+            <option>Water Pollution</option>
+            <option>Waste Dumping</option>
+            <option>Noise Pollution</option>
+        </select>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="5" placeholder="Describe the issue" required></textarea>
+
+        <label for="location">Location</label>
+        <input id="location" name="location" type="text" placeholder="Enter location">
+
+        <label for="imageInput">Upload Image</label>
+        <input id="imageInput" name="image" type="file" accept="image/*">
+
+        <div id="preview"></div>
+
+        <button type="submit">
+            Submit Report
+        </button>
+
+    </form>
+
+</div>
+
+<script src="js/report.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

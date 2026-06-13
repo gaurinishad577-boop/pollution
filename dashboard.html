@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoReport Dashboard</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/dashboard.css">
+
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+
+        <h1>EcoReport Dashboard</h1>
+
+        <button class="logout-btn">
+            Logout
+        </button>
+
+    </header>
+
+    <div class="container">
+
+        <section class="welcome">
+
+            <h2>Welcome, Gauri 👋</h2>
+
+            <p>
+                Track and manage your environmental complaints.
+            </p>
+
+        </section>
+
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Complaints</h3>
+                <p>12</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <p>5</p>
+            </div>
+
+            <div class="card">
+                <h3>In Progress</h3>
+                <p>3</p>
+            </div>
+
+            <div class="card">
+                <h3>Resolved</h3>
+                <p>4</p>
+            </div>
+
+        </section>
+
+        <section class="action-section">
+
+            <button class="report-btn"
+            onclick="window.location.href='report.html'">
+
+                + Report New Complaint
+
+            </button>
+
+        </section>
+
+        <section class="table-container">
+
+            <h2 style="margin-bottom:20px;">
+                Recent Complaints
+            </h2>
+
+            <table>
+
+                <tr>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                </tr>
+
+                <tr>
+                    <td>Plastic Waste Near River</td>
+                    <td>Garbage</td>
+                    <td class="pending">Pending</td>
+                    <td>13/06/2026</td>
+                </tr>
+
+                <tr>
+                    <td>Factory Smoke</td>
+                    <td>Air Pollution</td>
+                    <td class="progress">In Progress</td>
+                    <td>10/06/2026</td>
+                </tr>
+
+                <tr>
+                    <td>Dirty Water Drain</td>
+                    <td>Water Pollution</td>
+                    <td class="resolved">Resolved</td>
+                    <td>08/06/2026</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
+

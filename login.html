@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - EcoReport</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/auth.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <h2>EcoReport</h2>
+        </div>
+
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
+    </nav>
+
+    <!-- Login Form -->
+    <div class="form-container">
+
+        <h2>Login</h2>
+
+        <form id="loginForm">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+
+            <div class="auth-actions">
+                <a class="small-link" href="register.html">Create account</a>
+                <a class="small-link" href="#">Forgot password?</a>
+            </div>
+
+        </form>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="./js/main.js"></script>
+
+</body>
+</html>
